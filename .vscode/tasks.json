@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "AutoWebCoder: Kích hoạt sinh code (Trigger)",
+            "type": "process",
+            "command": "${workspaceFolder}\\AutoWebCoder\\venv\\Scripts\\python.exe",
+            "args": [
+                "${workspaceFolder}\\AutoWebCoder\\trigger.py"
+            ],
+            "presentation": {
+                "reveal": "never",
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
